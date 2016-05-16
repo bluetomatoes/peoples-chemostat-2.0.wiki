@@ -1,0 +1,5 @@
+## Spinner Design and Manufacture
+
+Based on early studies of the literature (i.e. Wikipedia) we realized that it would be valuable to agitate the chemostat vessels to prevent selection for bacteria that stuck to the sides of the glass. We considered magnetic stir bars, but decided this would be costly and difficult to implement given we had 4 chambers running simultaneously in a water bath. Our next best thought was to design paddles that we'd mount in the vessel and would rotate 24/7, stirring the chemostat culture. We used SolidWorks to design a basic two-blade paddle, 3D-printed a couple of prototypes out of PLA plastic, and then set off an order to xometry.com [note: as of April 2016, Xometry has a referral program that gives $50 to a new customer and then $50 to his or her referrer at the customer's first purchase, use our referral link [here](https://get.xometry.com/invite/05523)]. We printed the paddles using SLA rather than a standard 3D PLA print as we felt it would be more likely to stand up to the heat and pressure of autoclaving. To be fair, we haven't tried PLA, but test at your own risk. 
+
+We purchased ceramic ball bearings from VXB.com 
